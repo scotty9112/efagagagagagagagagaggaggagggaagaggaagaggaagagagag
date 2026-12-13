@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "monotone_gui",
+  "version": "${version}",
+  "name": "Monotone GUI",
+  "description": "Turns the whole screen (including the inventory and hotbar items) monotone while the player is in a chosen dimension.",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.monotonegui.MonotoneGuiClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,16 @@
+BUILDING THE MOD WITHOUT INSTALLING ANYTHING (uses GitHub's free build servers)
+--------------------------------------------------------------------------------
+1. Make a free account at github.com and click  New repository  (any name, Public or Private).
+2. On the new repo page click  "uploading an existing file".
+3. Drag EVERYTHING that is inside this 2_MOD_SOURCE folder into the page
+   (the files build.gradle, gradle.properties, settings.gradle AND the folders  src  and  .github).
+   If your computer hides the  .github  folder, instead use  Add file > Create new file,
+   type the name  .github/workflows/build.yml  and paste in the contents of that file from this folder.
+4. Click  Commit changes.
+5. Open the  Actions  tab. A run called "build" starts; wait for the green tick (about 2-3 minutes).
+6. Click the finished run, scroll to  Artifacts, download  mod-jar,  unzip it.
+7. Use the jar that does NOT end in "-sources". Put it in  .minecraft/mods.
+
+If the build fails (red cross), open the run, copy the error text and send it to Claude.
+
+ALTERNATIVE (if you have Java 21 + Gradle 8.12): run   gradle build   in this folder; the jar is in build/libs.
